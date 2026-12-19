@@ -1,0 +1,40 @@
+{
+  "name": "myriad-pixelforge",
+  "private": true,
+  "version": "0.6.0",
+  "description": "MYRIAD PIXELFORGE — a local-first, open-source graphic design and image editing studio for the browser.",
+  "author": "Udit Vashisht",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "art": "node scripts/make-readme-art.mjs"
+  },
+  "dependencies": {
+    "@types/node": "^24.19.5",
+    "fabric": "^7.4.0",
+    "gifenc": "^1.0.3",
+    "jsbarcode": "^3.12.3",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.544.0",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

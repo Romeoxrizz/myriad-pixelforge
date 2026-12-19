@@ -1,0 +1,9 @@
+{
+  // Static assets only: run `npm run build` first so ./dist exists.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "myriad-pixelforge",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
